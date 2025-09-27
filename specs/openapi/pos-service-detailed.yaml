@@ -1,0 +1,11 @@
+openapi: 3.1.0
+info:
+  title: Paketix POS Service
+  version: 1.0.0
+paths:
+  /orders:
+    post:
+      summary: Create order with ÖKC integration
+      x-okc-required: true
+      requestBody:
+        $ref: '#/components/requestBodies/CreateOrder'
